@@ -1,0 +1,82 @@
+---
+title: "Javiera Munoz Estrada"
+format:
+  html:
+    theme: cosmo
+    toc: false
+    number-sections: false
+    page-layout: full
+    smooth-scroll: true
+lang: en
+title-block-style: none
+---
+
+## Contact Information
+
+<div class="hero-text">
+  <h1>Javiera Munoz Estrada</h1>
+  <p class="tagline">
+    MBA Candidate · Finance & Healthcare | Nursing + Accounting | Vancouver, BC
+  </p>
+  <p class="contact">
+    ✉️ <a href="mailto:javiera.estrada@hotmail.com">javiera.estrada@hotmail.com</a><br>
+    📞 <a href="tel:+16729642468">+1 (672) 964-2468</a><br>
+    🔗 <a href="https://www.linkedin.com/in/javiera-munoz-48a518379" target="_blank" rel="noopener">
+      linkedin.com/in/javiera-munoz-48a518379
+    </a>
+  </p>
+</div>
+
+<style>
+.hero-text { 
+  text-align: left; 
+  margin: 1rem auto; 
+  padding: 1rem; 
+  border: 1px solid #eaeaea; 
+  border-radius: 12px; 
+  background: #fff; 
+  max-width: 800px;
+}
+.hero-text h1 { margin: 0; font-size: 2rem; }
+.tagline { margin: .25rem 0 .75rem 0; opacity: .9; }
+.contact a { text-decoration: none; }
+.contact a:hover { text-decoration: underline; }
+</style>
+
+## About {#about}
+MBA candidate at University Canada West with a strong background spanning healthcare and finance. Over seven years as a Registered Nurse and more than two years as an Accounting Assistant in the cleaning and facilities services industry. Skilled in financial reporting, invoicing, and client relationship management; known for empathy, clarity, and problem solving under pressure. Motivated to connect business, healthcare, and digital innovation to create value across teams and stakeholders.
+
+## Education
+- **Master of Business Administration (in progress)** — University Canada West, Vancouver, BC  
+- **Bachelor of Nursing** — Central of Chile University, Santiago, Chile
+
+## Professional Experience & Highlights
+### Accounting Assistant — Bitacora (Remote) · Santiago, Chile · 02/2024–Present
+- Process invoices, payments, and expense reports with high accuracy and policy compliance.
+- Prepare month-end support and reconcile client accounts to resolve discrepancies.
+- Communicate billing matters with clients, improving clarity, trust, and on-time payments.
+
+### Registered Nurse — Emergency & Public Assistance Hospital · Santiago, Chile · 07/2017–01/2024
+- Guided and supported patients’ families with empathy in high stress environments.
+- Coordinated with multidisciplinary teams to optimize care plans and outcomes.
+- Delivered quality care while demonstrating exceptional organization and attention to detail.
+
+## Key Skills & Strengths
+- Financial Reporting · Invoicing & Reconciliation · Client Accounts
+- Problem Solving & Conflict Resolution · Attention to Detail & Organization
+- Assertive Communication & Empathy · Team Leadership & Collaboration
+- Fast Learner · Adaptability · Customer Relationship Management
+
+## Contact
+- 📧 **Email:** <a href="mailto:javiera.estrada@hotmail.com">javiera.estrada@hotmail.com</a>  
+- 📞 **Phone:** <a href="tel:+16729642468">+1 (672) 964-2468</a>  
+- 🔗 **LinkedIn:** <a href="https://www.linkedin.com/in/javiera-munoz-48a518379" target="_blank" rel="noopener">linkedin.com/in/javiera-munoz-48a518379</a>
+
+<footer class="footer" role="contentinfo" aria-label="Footer">
+  <p>© <span id="year"></span> Javiera Muñoz Estrada · Vancouver, BC · Single-page Quarto portfolio</p>
+</footer>
+
+<script>
+  // Accessibility-friendly dynamic year
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
